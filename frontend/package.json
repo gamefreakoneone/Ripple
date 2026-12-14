@@ -1,0 +1,26 @@
+{
+  "name": "ripple",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "@xyflow/react": "^12",
+    "zustand": "^5",
+    "motion": "^12",
+    "lucide-react": "^0.545.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1",
+    "typescript": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "@tailwindcss/vite": "^4",
+    "playwright-core": "^1.55"
+  }
+}
